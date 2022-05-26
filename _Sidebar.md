@@ -1,9 +1,8 @@
-## **Getting Started**
+## **LB2 foobar2000 Control**
 
-* [Installation](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
+* [Getting Started](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
 * [Updating](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
-* [Example Deck](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
-* [Extension Command Usage](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
+* [FAQ](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
 
 ## **Docs**
 ### **Playlist Commands**
