@@ -1,5 +1,3 @@
-# Playlist Commands
-
 ## Get Playlists
 
 Returns an array of objects containing data of playlist(s).
