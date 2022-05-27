@@ -7,8 +7,8 @@
 ## **Docs**
 ### **Playlist Commands**
 
-* [Get Playlists](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
-* [Get Playlist Songs](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
+* [Get Playlists](https://github.com/Landiie/LB2-foobar2000-Control/wiki/Playlist-Commands#get-playlists)
+* [Get Playlist Songs](https://github.com/Landiie/LB2-foobar2000-Control/wiki/Playlist-Commands#get-playlist-songs)
 * [Add Playlist](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
 * [Remove Playlist](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
 * [Clear Playlist](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
