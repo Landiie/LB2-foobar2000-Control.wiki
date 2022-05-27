@@ -91,7 +91,7 @@ Input Parameters:
 | Count | 4 |
 |columns|%artist%,%title%|
 
-Response:
+Output:
 ```JSONC
 {
   "ababaa": { //Object Variable Name
@@ -114,5 +114,7 @@ Response:
   }
 }
 
+
+![Example LB](https://i.imgur.com/WT2beFC.gif)
 ```
 
