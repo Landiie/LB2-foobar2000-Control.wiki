@@ -114,7 +114,6 @@ Output:
   }
 }
 
-
-![Example LB](https://i.imgur.com/WT2beFC.gif)
 ```
+![Example LB](https://i.imgur.com/WT2beFC.gif)
 
