@@ -65,3 +65,54 @@ Returns an object with an array of objects containing an array of each song's co
 | Offset | _int_| ❌ | Starting index of songs to grab (if you don't want all songs) |
 | Count | _int_| ✔ | Total number of songs to grab |
 | Columns | _string (special syntax)_ | ✔ | A comma delimited list of column data to return (e.g. "%artist%,%title%")<br /><br />you may also not use colons, however, everything returns in one line which is not ideal.|
+
+ℹ _If the amount of returned songs is huge, browsing it in the variable viewer can effectively *softlock* the application! please refer to the documentation to avoid using the variable viewer for massive amounts of returned songs!_
+
+### Responses
+
+|Value|Type|Description|
+|-|-|-|
+|`.offset`|_int_|Returns the provided offset|
+|`.totalCount`|_int_|Returns the total amount of songs inside the playlist (not using offset)
+|`.items[]`|Array| An Array of song objects using offset and count.|
+|`.items[0-?]`|Object| Container to hold `columns[]` array.|
+|`.items[0-?].columns[]`|Array| Array of column data requested|
+|`.items[0-?].columns[0-?]`|Array| column data is in order of provided pattern. Depending on how many comma delimited entries, this array can have multiple entries. <br /><br /> e.g. %album%,%title%,%length% => columns[0],columns[1],columns[2]|
+
+### Example Response
+
+Input Parameters:
+
+|Box Name       | Value |
+|---------------|--------|
+| Save Object Variable | ababaa|
+| Playlist ID | p18 |
+| Offset | 0 |
+| Count | 4 |
+|columns|%artist%,%title%|
+
+Response:
+```JSONC
+{
+  "ababaa": { //Object Variable Name
+    "items": [
+      {
+        "columns": ["Vansire", "A Long Drive Back"] //%artist%,%title%
+      },
+      {
+        "columns": ["Röyksopp", "Remind Me (someone else's radio remix)"]
+      },
+      {
+        "columns": ["Clario", "4Ever"]
+      },
+      {
+        "columns": ["Joji", "Gimme Love"]
+      }
+    ],
+    "offset": 0,
+    "totalCount": 4
+  }
+}
+
+```
+
