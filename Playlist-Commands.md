@@ -1,4 +1,4 @@
-## Get Playlists
+# Get Playlists
 
 Returns an array of objects containing data of playlist(s).
 ### Parameters
@@ -19,7 +19,7 @@ Returns an array of objects containing data of playlist(s).
 |`.playlists[0-?].itemCount`|_int_|Number of songs inside playlist|
 |`.playlists[0-?].title`|_string_|Title of playlist|
 
-### Example Response
+### Example 📝
 
 ```JSON
 {
@@ -54,7 +54,7 @@ Returns an array of objects containing data of playlist(s).
 
 ![Example LB](https://i.imgur.com/WT2beFC.gif)
 
-## Get Playlist Songs
+# Get Playlist Songs
 
 Returns an object with an array of objects containing an array of each song's column data (wtf)
 
@@ -79,7 +79,7 @@ Returns an object with an array of objects containing an array of each song's co
 |`.items[0-?].columns[]`|Array| Array of column data requested|
 |`.items[0-?].columns[0-?]`|Array| column data is in order of provided pattern. Depending on how many comma delimited entries, this array can have multiple entries. <br /><br /> e.g. %album%,%title%,%length% => columns[0],columns[1],columns[2]|
 
-### Example Response
+### Example 📝
 
 Input Parameters:
 
