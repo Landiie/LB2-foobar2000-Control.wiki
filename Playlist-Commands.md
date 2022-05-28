@@ -56,7 +56,7 @@ Returns an array of objects containing data of playlist(s).
 
 # Get Playlist Songs
 
-Returns an object with an array of objects containing an array of each song's column data (wtf)
+Returns an object with an array of objects containing an array of each song's column data (wtf).
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
@@ -91,7 +91,7 @@ Input Parameters:
 | Count | 4 |
 |columns|%artist%,%title%|
 
-Output:
+Response:
 ```JSONC
 {
   "ababaa": { //Object Variable Name
@@ -116,4 +116,83 @@ Output:
 
 ```
 ![Example LB](https://i.imgur.com/pygDjW6.gif)
+
+
+# Add Playlist
+
+Adds a new playlist.
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Title|_string_|✔| The title of the playlist|
+|Index|_int_|❌| position of where you wish to put your playlist. Leaving blank places the new playlist at the end.|
+
+# Remove Playlist
+
+Removes a playlist.
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to delete/remove.|
+
+⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
+
+# Clear Playlist
+
+Clears a playlist of it's songs.
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to clear/delete all songs from|
+
+⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
+
+# Move Playlist
+
+Moves a playlist from one position to another in the playlist list.
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Source playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to move|
+|Destination Index|_int_|✔| The position where you want the playlist to be moved to.|
+
+### Example 📝
+
+Before: 
+
+![before ex pic move playlist command](https://i.imgur.com/2z3jFVI.png)
+
+Input Parameters:
+|Box Name       | Value |
+|---------------|--------|
+|Source playlistID/index|p22 (id of Upbeat Songs|
+|Destination index|2|
+
+After:
+
+![after ex pic move playlist](https://i.imgur.com/q0CnGUh.png)
+
+# Rename Playlist
+
+Renames a specified playlist.
+
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|New Title|_string_|✔|New Title to rename the playlist to|
+|playlistID/index|_string_|✔|The Playlist ID or position of the playlist you are renaming|
+
+# Move song to Playlist
+
+Moves songs from one playlist, to another using a specified stringified array.
+
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Source playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to move the song(s) from|
+|Target playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to move the song(s) to|
+|Target index|_string_|❌|The position of where you want the moved song(s) to be in the target playlist. Leaving blank moves them to the end of the target playlist.|
+|Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position. The order in which they are displayed in the array is the pattern that will be reflected on the target playlist.<br /><br />If confused, refer to the example below!|
+
+
 
