@@ -23,9 +23,20 @@ Sets the song for the player.
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
-| playlistID/index| _string_| ✔ | The playback mode you wish to set.<br><br>**Playback Modes:**<br>Default, Repeat (Playlist), Repeat (Track), Random, Shuffle (Tracks), Shuffle (Albums), and Shuffle (Folders)|
+|playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to play a song from.|
+|Song Index|_string_|✔| The index of the song you wish to play |
 
-### Responses
+# Get Current Song Info
+
+Gets the current set/playing song info from the player.
+### Parameters
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Save Object Variable|_string_|✔| The Object Variable you wish to save to.|
+| Columns | _string (special syntax)_ | ✔ | A comma delimited list of column data to return (e.g. "%artist%,%title%")<br /><br />you may also not use colons, however, everything returns in one line which is not ideal.|
+
+WIP
 
 |Value|Type|Description|
 |-|-|-|
