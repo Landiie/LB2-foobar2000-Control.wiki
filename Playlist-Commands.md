@@ -208,6 +208,7 @@ Input Parameters:
 |Target index| 0 |
 |Stringified Songs Array| `"[6, 7, 11, 12]"` |
 
+
 ![example lb move to playlist](https://i.imgur.com/TzcKtvX.png)
 
 Result:
