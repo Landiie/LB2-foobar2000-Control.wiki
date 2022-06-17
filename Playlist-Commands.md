@@ -57,6 +57,7 @@ Returns an array of objects containing data of playlist(s).
 # Get Playlist Songs
 
 Returns an object with an array of objects containing an array of each song's column data (wtf).
+### Parameters
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
