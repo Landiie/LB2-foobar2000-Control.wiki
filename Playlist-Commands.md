@@ -278,19 +278,23 @@ Copy songs from specified playlist into itself.
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
 |playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to copy song(s) from and to|
+|Target index|_string_|❌|The position of where you want the copied song(s) to be in the playlist. Leaving blank copies them to the end of the playlist.|
 |Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position.<br /><br />If confused, refer to the example below!|
 
 ### Example 📝
 
+Copies first song to first position in playlist
+
 Input Parameters:
 |Box Name|Value|
 |-|-|
-|playlistID/index| "p23" (a playlist ID) |
-|Stringified Songs Array| `"[0, 1, 4, 5]"` |
+|playlistID/index| "p15" (a playlist ID) |
+|Target Index| 0 |
+|Stringified Songs Array| `"[0]"` |
 
 Using `Stringify Array` to create the stringified array
 
-![example lb remove songs](https://i.imgur.com/YSpHo0a.png)
+![example lb copy songs](https://i.imgur.com/GtA3Dlq.png)
 
 
 
