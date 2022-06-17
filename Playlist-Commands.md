@@ -208,6 +208,7 @@ Input Parameters:
 |Target index| 0 |
 |Stringified Songs Array| `"[6, 7, 11, 12]"` |
 
+Using `Stringify Array` to create the stringified array
 
 ![example lb move to playlist](https://i.imgur.com/TzcKtvX.png)
 
@@ -249,8 +250,47 @@ Result:
 
 ![result copy to playlist](https://i.imgur.com/K2th0W6.png)
 
+# Remove Songs
 
+Remove songs from specified playlist.
 
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to delete song(s) from|
+|Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position.<br /><br />If confused, refer to the example below!|
+
+### Example 📝
+
+Input Parameters:
+|Box Name|Value|
+|-|-|
+|playlistID/index| "p23" (a playlist ID) |
+|Stringified Songs Array| `"[0, 1, 4, 5]"` |
+
+Using `Stringify Array` to create the stringified array
+
+![example lb remove songs](https://i.imgur.com/YSpHo0a.png)
+
+# Copy Songs
+
+Copy songs from specified playlist into itself.
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to copy song(s) from and to|
+|Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position.<br /><br />If confused, refer to the example below!|
+
+### Example 📝
+
+Input Parameters:
+|Box Name|Value|
+|-|-|
+|playlistID/index| "p23" (a playlist ID) |
+|Stringified Songs Array| `"[0, 1, 4, 5]"` |
+
+Using `Stringify Array` to create the stringified array
+
+![example lb remove songs](https://i.imgur.com/YSpHo0a.png)
 
 
 
