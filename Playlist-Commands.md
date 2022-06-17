@@ -210,6 +210,45 @@ Input Parameters:
 
 ![example lb move to playlist](https://i.imgur.com/TzcKtvX.png)
 
+Result:
+
+![result move to playlist](https://i.imgur.com/Q1K9wrr.png)
+
+# Copy songs to Playlist
+
+Copies songs from one playlist, to another using a specified stringified array.
+
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Source playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to copy the song(s) from|
+|Target playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to copy the song(s) to|
+|Target index|_string_|❌|The position of where you want the copied song(s) to be in the target playlist. Leaving blank copies them to the end of the target playlist.|
+|Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position. The order in which they are displayed in the array is the pattern that will be reflected on the target playlist.<br /><br />If confused, refer to the example below!|
+
+### Example 📝
+
+**Goal**: Copy these six songs from the "Chill Songs" playlist into the "Upbeat Songs" playlist.
+
+![before copy songs to playlist](https://i.imgur.com/LNMcIMg.png)
+
+Input Parameters:
+|Box Name|Value|
+|-|-|
+|Source playlistID/index| "p1" ("Chill Songs" playlist ID) |
+|Target playlistID/index| "p2" ("Upbeat Songs" playlist ID) | 
+|Target index| 0 |
+|Stringified Songs Array| `"[3, 4, 5, 6, 7, 8]"` |
+
+Using `Stringify Array` to create the stringified array
+
+![example lb copy songs to playlist](https://i.imgur.com/AO6hleK.png)
+
+Result:
+
+![result copy to playlist](https://i.imgur.com/K2th0W6.png)
+
+
 
 
 
