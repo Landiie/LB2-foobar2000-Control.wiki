@@ -129,23 +129,23 @@ Adds a new playlist.
 
 # Remove Playlist
 
+⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
+
 Removes a playlist.
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
 |playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to delete/remove.|
 
-⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
-
 # Clear Playlist
+
+⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
 
 Clears a playlist of it's songs.
 
 |Box Name       |Type    |required?|Description          |
 |---------------|--------|---------|---------------------|
 |playlistID/index|_string_|✔| The Playlist ID or index of the playlist you wish to clear/delete all songs from|
-
-⚠ **This command is destructive! Make sure to save your playlists before using in more complicated scenarios!**
 
 # Move Playlist
 
@@ -182,7 +182,7 @@ Renames a specified playlist.
 |New Title|_string_|✔|New Title to rename the playlist to|
 |playlistID/index|_string_|✔|The Playlist ID or position of the playlist you are renaming|
 
-# Move song to Playlist
+# Move songs to Playlist
 
 Moves songs from one playlist, to another using a specified stringified array.
 
@@ -193,6 +193,25 @@ Moves songs from one playlist, to another using a specified stringified array.
 |Target playlistID/index|_string_|✔|The Playlist ID or position of the playlist you wish to move the song(s) to|
 |Target index|_string_|❌|The position of where you want the moved song(s) to be in the target playlist. Leaving blank moves them to the end of the target playlist.|
 |Stringified Songs Array|_string_|✔|An array of song indexes/positions stringified using `Stringify Array`. A way to do this is to create a new array with `Create Array`, and use `Array Insert` to insert any song(s) you want via their index/position. The order in which they are displayed in the array is the pattern that will be reflected on the target playlist.<br /><br />If confused, refer to the example below!|
+
+### Example 📝
+
+**Goal**: Move these four songs from the "Chill Songs" playlist into the "Upbeat Songs" playlist.
+
+![playlist to move songs from](https://i.imgur.com/ZRIc1Ze.png)
+
+Input Parameters:
+|Box Name|Value|
+|-|-|
+|Source playlistID/index| "p1" ("Chill Songs" playlist ID) |
+|Target playlistID/index| "p2" ("Upbeat Songs" playlist ID) | 
+|Target index| 0 |
+|Stringified Songs Array| `"[6, 7, 11, 12]"` |
+
+![example lb move to playlist](https://i.imgur.com/TzcKtvX.png)
+
+
+
 
 
 
