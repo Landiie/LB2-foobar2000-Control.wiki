@@ -17,5 +17,7 @@ If you are able to get your current song's information displayed in a pop-up box
 
 During installation, a deck is installed. This deck is an example deck, where you can test out (almost) every command on your foobar2000 instance using the Lioranboard Streamdeck. Every command is listed, however, the destructive ones (Remove playlist, Rename playlist, Remove songs, etc) do not work and instead point towards the wiki.
 
+This deck also doubles as the installer logic, and contains button links to my socials, my shop for more extensions, and a documentation button to link to this wiki here. It's recommended you keep this deck installed until you're installation is successful (install button is there if it fails the first time) and you are familiar with how the commands interact with each other in a real scenario.
+
 
 
