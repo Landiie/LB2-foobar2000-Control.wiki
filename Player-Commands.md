@@ -36,49 +36,59 @@ Gets the current set/playing song info from the player.
 |Save Object Variable|_string_|✔| The Object Variable you wish to save to.|
 | Columns | _string (special syntax)_ | ✔ | A comma delimited list of column data to return (e.g. "%artist%,%title%")<br /><br />you may also not use colons, however, everything returns in one line which is not ideal.|
 
-WIP
+### Response
 
 |Value|Type|Description|
 |-|-|-|
-|`.playlists[]`|_Array_|Array containing objects of each playlist|
-|`.playlists[0-?]`|_Object_|Object containing arrays of each playlist|
-|`.playlists[0-?].id`|_string_|Playlist's ID|
-|`.playlists[0-?].index`|_int_|Playlist's index (position) in list |
-|`.playlists[0-?].isCurrent`|_boolean_|Returns true if playlist is currently selected|
-|`.playlists[0-?].itemCount`|_int_|Number of songs inside playlist|
-|`.playlists[0-?].title`|_string_|Title of playlist|
+|`.duration`|_int_|Number indicating the duration of the current song|
+|`.index`|_int_|Song's position in the playlist|
+|`.playlistIndex`|_int_|Playlist's position in playlist list that the current song resides in|
+|`.position`|_int_|Current song's position relative to `.duration` |
+|`.playlistId`|_String_|Playlist ID of the current song's location|
+|`.columns[]`|_Array_|Array of column data requested|
+|`.columns[0-?]`|_String_| column data is in order of provided pattern. Depending on how many comma delimited entries, this array can have multiple entries. <br /><br /> e.g. %album%,%title%,%length% => columns[0],columns[1],columns[2]|
 
-### Example 📝
+### Example Response📝
 
-```JSON
+```JSONC
 {
-  "playlists": [
-    {
-      "id": "p22",
-      "index": 0,
-      "isCurrent": true,
-      "itemCount": 1871,
-      "title": "Stream Playlist",
-      "totalTime": 0.0
-    },
-    {
-      "id": "p18",
-      "index": 1,
-      "isCurrent": false,
-      "itemCount": 1,
-      "title": "Personal Playlist",
-      "totalTime": 0.0
-    },
-    {
-      "id": "p4",
-      "index": 2,
-      "isCurrent": false,
-      "itemCount": 0,
-      "title": "Personal Playlist's Personal Playlist",
-      "totalTime": 0.0
-    }
-  ]
+  "currentSongInfo": { //Save Object Variable
+    "position": 6.806788, //position relative to duration below
+    "duration": 245.121458,
+    "columns": ["Remind Me (someone else's radio remix)", "Remind Me", "4:05"], //%title%,%album%,%length%
+    "playlistIndex": 4,
+    "playlistId": "p5",
+    "index": 15
+  }
 }
 ```
 
-![Example LB](https://i.imgur.com/WT2beFC.gif)
+![Example LB get current song info](https://i.imgur.com/thJjBNQ.gif)
+
+# Get Song Artwork
+
+Gets the specified song's artwork as a direct link.
+
+### Parameters
+
+|Box Name       |Type    |required?|Description          |
+|---------------|--------|---------|---------------------|
+|Save Variable|_string_|✔|The Variable you wish to save to|
+|Playlist ID| _string_ | ✔ |The Playlist ID (not index) of the playlist the song resides in|
+|Song Index| _int_ | ✔ |The song's index in the playlist|
+
+### Response
+
+|Value|Type|Description|
+|-|-|-|
+|`.`|_String_|The direct link to the song's artwork. Can be displayed using a OBS Web Source|
+
+### Example Response📝
+
+```JSONC
+{
+  "songArtwork": "http://127.0.0.1:8880/api/artwork/p5/4" // Save Variable containing returned direct link
+}
+```
+
+![example lb obs Song Artwork](https://i.imgur.com/sXLsiaq.png)
