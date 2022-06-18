@@ -13,7 +13,7 @@ If you are able to get your current song's information displayed in a pop-up box
 
 ### "foobar2000" Deck
 
-![foobar2000 deck](https://im5.ezgif.com/tmp/ezgif-5-9ca419338d.png)
+![foobar2000 deck](https://raw.githubusercontent.com/Landiie/LB2-foobar2000-Control/main/wiki/assets/foobar2000%20example%20deck.png)
 
 During installation, a deck is installed. This deck is an example deck, where you can test out (almost) every command on your foobar2000 instance using the Lioranboard Streamdeck. Every command is listed, however, the destructive ones (Remove playlist, Rename playlist, Remove songs, etc) do not work and instead point towards the wiki.
 
