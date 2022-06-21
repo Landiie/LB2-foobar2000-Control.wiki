@@ -19,6 +19,8 @@ During installation, a deck is installed. This deck is an example deck, where yo
 
 This deck also doubles as the installer logic, and contains button links to my socials, my shop for more extensions, and a documentation button to link to this wiki here. It's recommended you keep this deck installed until you're installation is successful (install button is there if it fails the first time) and you are familiar with how the commands interact with each other in a real scenario.
 
+# Transmitter
+
 # General Extension Command Usage
 
 ![local variable persist visual](https://i.imgur.com/vM0Ppih.png)
