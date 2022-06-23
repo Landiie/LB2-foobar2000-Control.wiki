@@ -2,7 +2,7 @@
 
 ### Installation
 
-**This requires Lioranboard version "2022.3.0 CE" or higher to work! Download Lioranboard 2 [here](https://github.com/LioranBoard/LioranBoard-2-Official/releases/)
+**This requires Lioranboard version "2022.3.0 CE" or higher to work!** Download Lioranboard 2 [here](https://github.com/LioranBoard/LioranBoard-2-Official/releases/)
 
 1. Download the .zip from my Ko-Fi shop here: [LB2 foobar2000 control](https://ko-fi.com/s/c923ebaadc).
 2. Download the [beefweb remote control for foobar2000](https://www.foobar2000.org/components/view/foo_beefweb) plugin, and open foobar2000.
