@@ -42,3 +42,14 @@ Then do whatever you want with that sweet, sweet data!
 I value updates a lot, so i can ensure everyone has the top quality product! When the transmitter connects, there is an automatic update check. If there is a new update available, an alert message will be displayed in your receiver to check your transmitter for an update button which checks, and provides a link to the releases section of this extension.
 
 If you have a lot of alert messages pop up on transmitter connect, you might miss it. I recommend clicking the "Check for updates" button in this extension's tab in the transmitter every so often, or if you encounter an issue out of the blue.
+
+### ⚠ Updating Procedure
+
+To update this extension, please follow the steps below!
+
+1. Unzip the downloaded .zip into your `(LB Install path)/transmitter/extensions/foobar2000` folder
+2. Delete the provided "foobar2000" deck in Lioranboard 2 if you haven't already. Every update installs a new deck.
+3. Install the extension as normal. Select "No" when the prompt about installing pops up. You're updating!
+4. If you want to make sure your installation still works, Check your transmitter and click "Check Connection Status" while foobar2000 is open. This will let you know if Lioranboard 2 can properly receive data from foobar2000
+via the transmitter!
+
