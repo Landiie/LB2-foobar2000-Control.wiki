@@ -2,12 +2,16 @@
 
 ### Installation
 
-1. Download the .zip from my Ko-Fi shop here: (uh... when i upload it. secret message!!!!)
-2. Create the "foobar2000" folder in `(LB2 INSTALLATION PATH)\transmitter\extensions\`, and extract the .zip contents inside.
-3. Open Lioranboard 2, and open your Transmitter via clicking the `Transmitter > Open in browser` button on the left side menu.
-4. In that same menu, Install the .LB2 file located inside your "foobar2000" folder.
+1. Download the .zip from my Ko-Fi shop here: [LB2 foobar2000 control](https://ko-fi.com/s/c923ebaadc).
+2. Download the [beefweb remote control for foobar2000](https://www.foobar2000.org/components/view/foo_beefweb) plugin, and open foobar2000.
+3. in the top bar, go to `File > Preferences` and click the "Install..." button to install the .fb2k file you downloaded.
+4. close foobar2000.
+5. Create the **"foobar2000"** folder in `(LB2 INSTALLATION PATH)\transmitter\extensions\`, and extract the .zip contents inside.
+   + ⚠ If you do not have an "extensions" folder inside your transmitter folder, create one!
+6. Open Lioranboard 2, and open your Transmitter via clicking the `Transmitter > Open in browser` button on the left side menu.
+7. In that same menu, Install the .LB2 file located inside your "foobar2000" folder.
    + ⚠ The .LB2 file alongside the other loose files MUST be located inside `(LB2 INSTALLATION PATH)\transmitter\extensions\foobar2000`. The extension will NOT install properly if this isn't correct!
-5. Go through the installation wizard!
+8. Go through the installation wizard! It will tell you the rest!
 
 If you are able to get your current song's information displayed in a pop-up box, you're set and ready to roll!
 
