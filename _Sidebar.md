@@ -1,8 +1,7 @@
 ## **LB2 foobar2000 Control**
 
 * [Getting Started](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
-* [Updating](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
-* [FAQ](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home)
+* [Updating](https://github.com/Landiie/LB2-foobar2000-Control/wiki/home#Updating)
 
 ## **Docs**
 ### **Playlist Commands**
